@@ -1,0 +1,10 @@
+vulnerabilities:
+  - id: CVE-2025-47273
+    purls:
+      - "pkg:pypi/setuptools@70.3.0"
+    statement: >
+      False positive from pip's embedded SBOM.
+      pip vendors pkg_resources only, not the vulnerable
+      setuptools PackageIndex code. Actual installed
+      setuptools version is 84.1.0.
+
