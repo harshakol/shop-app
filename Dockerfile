@@ -5,9 +5,12 @@ WORKDIR /app
 ENV PYTHONDONTWRITEBYTECODE=1
 ENV PYTHONUNBUFFERED=1
 
+# Upgrade setuptools to a security-fixed version
+RUN python -m pip install --no-cache-dir --upgrade "setuptools==84.1.0"
+
 COPY requirements.txt .
 
-RUN pip install --no-cache-dir -r requirements.txt
+RUN python -m pip install --no-cache-dir -r requirements.txt
 
 RUN useradd --create-home --shell /usr/sbin/nologin appuser
 
