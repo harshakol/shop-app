@@ -10,7 +10,8 @@ def test_root_endpoint():
     assert response.status_code == 200
     assert response.json() == {
         "message": "Welcome to Shop API",
-        "status": "running"
+        "status": "running",
+        "version": "1.1.0"
     }
 
 

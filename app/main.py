@@ -3,7 +3,7 @@ from fastapi import FastAPI
 app = FastAPI(
     title="Shop API",
     description="A production-style DevOps portfolio application",
-    version="1.0.0"
+    version="1.1.0"
 )
 
 
@@ -11,7 +11,8 @@ app = FastAPI(
 def root():
     return {
         "message": "Welcome to Shop API",
-        "status": "running"
+        "status": "running",
+        "version": "1.1.0"
     }
 
 
